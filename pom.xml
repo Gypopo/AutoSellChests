@@ -6,7 +6,7 @@
 
     <groupId>me.gypopo</groupId>
     <artifactId>autosellchests</artifactId>
-    <version>3.1.0</version>
+    <version>3.1.1</version>
     <packaging>jar</packaging>
 
     <name>AutoSellChests</name>
@@ -144,7 +144,7 @@
         <dependency>
             <groupId>com.gpplugins</groupId>
             <artifactId>GPLib</artifactId>
-            <version>1.1.1</version>
+            <version>1.1.2</version>
         </dependency>
         <dependency>
             <groupId>com.github.decentsoftware-eu</groupId>

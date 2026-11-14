@@ -1,5 +1,5 @@
 name: AutoSellChests
-version: '3.1.0'
+version: '3.1.1'
 main: me.gypopo.autosellchests.AutoSellChests
 description: A addon for EconomyShopGUI which uses custom chests to automatically sell its contents to shop
 api-version: '1.19'
@@ -39,6 +39,7 @@ dependencies:
     ChestProtect:
       required: false
     Lands:
+      load: BEFORE
       required: false
     Towny:
       required: false
