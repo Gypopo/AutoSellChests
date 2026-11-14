@@ -19,7 +19,7 @@ public enum SimpleEnchant {
             Version ver = new Version(Bukkit.getServer().getClass().getPackage().getName().split("\\.")[3].replace("_", ".").replace("v", "").replace("R", ""));
             components = ver.isGreater(new Version("1.20.4")); // Checks whether package name is greater as v1_20_R3(ie. 1.20.5+)
         } catch (ArrayIndexOutOfBoundsException | IllegalArgumentException e) {
-            Version ver = new Version(Bukkit.getBukkitVersion().split("-")[0]);
+            Version ver = new Version(Bukkit.getBukkitVersion().split("-")[0].split("-")[0].split("\\.(?!\\d)")[0]); // Strip paper's meta
             components = ver.isGreater(new Version("1.20.4")); // Checks whether the re-allocated package name is greater as v1_20_R3(ie. 1.20.5+)
         }
     }
